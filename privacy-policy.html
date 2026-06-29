@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Multi Screen YouTube Viewer</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #1a1a1a;
+      --muted: #555;
+      --bg: #ffffff;
+      --border: #e5e5e5;
+      --accent: #c62828;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f2f2f2;
+        --muted: #b5b5b5;
+        --bg: #121212;
+        --border: #2e2e2e;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    h1, h2 {
+      line-height: 1.25;
+    }
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 0.25rem;
+    }
+    .updated {
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+    section {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    a {
+      color: var(--accent);
+    }
+    .lang-note {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Multi Screen YouTube Viewer · Last updated: June 23, 2026</p>
+    <p class="lang-note">Política de privacidad en inglés. Si necesitas una versión en español, contacta al desarrollador.</p>
+
+    <section>
+      <h2>Overview</h2>
+      <p>
+        Multi Screen YouTube Viewer ("the Extension") lets you watch multiple YouTube videos in a split-screen layout on YouTube.
+        This policy explains what information the Extension uses and how it is handled.
+      </p>
+    </section>
+
+    <section>
+      <h2>Information the Extension Uses</h2>
+      <ul>
+        <li><strong>Google account sign-in (OAuth):</strong> If you choose to sign in, Google provides an access token so the Extension can search YouTube on your behalf through the YouTube Data API. The Extension does not receive or store your Google password.</li>
+        <li><strong>Search queries:</strong> Terms you type in the Extension search boxes are sent to the YouTube Data API while you search.</li>
+        <li><strong>Local settings and history:</strong> Layout, language, accent color, preferences, and your local video history are stored on your device using Chrome storage (<code>chrome.storage</code>).</li>
+        <li><strong>YouTube playback:</strong> Videos are embedded from YouTube. YouTube may collect usage data according to <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What We Do Not Do</h2>
+      <ul>
+        <li>We do not sell your personal information.</li>
+        <li>We do not run our own servers to collect browsing history outside the Extension features described above.</li>
+        <li>We do not use the Extension for advertising or profiling.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <p>The Extension requests Chrome permissions only to provide its features:</p>
+      <ul>
+        <li><strong>YouTube pages:</strong> to show the multi-screen interface and embedded players.</li>
+        <li><strong>Google APIs / identity:</strong> to sign you in and search YouTube.</li>
+        <li><strong>Storage:</strong> to save your settings and local video history.</li>
+        <li><strong>Tabs / scripting:</strong> to activate the Extension on the active YouTube tab when needed.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Retention</h2>
+      <p>
+        Settings and history remain on your device until you clear them from the Extension, uninstall the Extension, or clear Chrome extension data.
+        OAuth tokens are managed by Chrome's identity API and Google.
+      </p>
+    </section>
+
+    <section>
+      <h2>Children</h2>
+      <p>The Extension is not directed to children under 13, and we do not knowingly collect personal information from children.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>We may update this policy from time to time. The "Last updated" date at the top will reflect the latest version.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Developer: Giovanni Roque<br>
+        GitHub: <a href="https://github.com/gioRDR/Obby" rel="noopener noreferrer">github.com/gioRDR/Obby</a><br>
+        Email: <a href="mailto:giovanni.diaz@gmail.com">giovanni.diaz@gmail.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
